@@ -35,6 +35,7 @@ The season compares free models on Kaggle with the same prompts, then makes shor
 | Episode | Title | Video | Practice files |
 |---|---|---|---|
 | S3E01 | The Free Voice Showdown | [Watch](https://www.youtube.com/watch?v=kp-9fBhG4h0) | [Drive folder](https://drive.google.com/drive/folders/1DbBiosZF7LFnfuVI6sD2wim8rtS_ok9F) |
+| S3E02 | The Factory Test | [Watch](https://www.youtube.com/watch?v=pwbNdo3cVLM) | [Drive folder](https://drive.google.com/drive/folders/1yhNTtm7EuFect_fqs_sYN8fV5H1lZe-l) |
 
 ## Standalone Explainers
 
