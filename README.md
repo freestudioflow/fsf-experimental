@@ -1,1 +1,54 @@
-IyBGU0YgRXhwZXJpbWVudGFsCgpTdXBwbGVtZW50YXJ5IGxpbmtzIGFuZCBub3RlcyBmb3IgdGhlIE11c2VWaWJlIFlvdVR1YmUgc2VyaWVzIGFib3V0IEZTRiAoRnJlZSBTdHVkaW8gRmxvdyk6IGVwaXNvZGUgdmlkZW9zLCBwcmFjdGljZSBmaWxlcywgYW5kIHN0YW5kYWxvbmUgZXhwbGFpbmVycy4KCkNoYW5uZWw6IFtNdXNlVmliZV0oaHR0cHM6Ly93d3cueW91dHViZS5jb20vQE11c2VWaWJlLWk0ZykKCiMjIFNlYXNvbiAxCgp8IEVwaXNvZGUgfCBUaXRsZSB8IFZpZGVvIHwgUHJhY3RpY2UgZmlsZXMgfAp8LS0tfC0tLS18LS0tLXwtLS0tfAp8IFMxRTAxIHwgTWVldCBGU0Y6IEluc3RhbGwgdG8gQWxsIENoZWNrcyBQYXNzZWQgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9Szh4UDlQdkctZ2spIHwg4oCUICB8CnwgUzFFMDIgfCBZb3VyIEZpcnN0IFJlYWwgTW90aW9uOiBCbGVuZGVyIENsYXkgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9ZzFTeVJUVHpVNzgpIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMUllUUF2aGxUZkpXaXA1QVo1LWlQU2F0NW1YU3ZSemplKSB8CnwgUzFFMDMgfCBBc3NldCBMaWJyYXJ5ICYgQ29uc2lzdGVuY3k6IENoYXJhY3RlciBUdXJuYXJvdW5kcyB8IFtXYXRjaF0oaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj11dEhsM1Z1USkgfCBbRHJpdmUgZm9sZGVyXShodHRwczovL2RyaXZlLmdvb2dsZS5jb20vZHJpdmUvZm9sZGVycy8xRktFS0VjVEhPQ0RreER1bkNYWnBNbDF1bFh6KXwKfCBTMUUwNCB8IFJlbW90ZSBSZW5kZXJpbmc6IEthZ2dsZSBDUFUgdG8gR1BVIFNlZ21lbnRzIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWpDbFprM2tsdUEpIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMVpLNkhPcG5mVEEteHppTXV1U3F1SmpwNC1kTDJSVXIpIHwKfCBTMUUwNSB8IFN0cmljdCBDb25zaXN0ZW5jeSBJcyBIYXJkOiBMYXlvdXRzLCBLZXlmcmFtZXMsIGFuZCBSZWNlaXB0cyB8IFtXYXRjaF0oaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1rRGtRX19lVnNjKSB8IFtEcml2ZSBmb2xkZXJdKGh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS9kcml2ZS9mb2xkZXJzLzFPd3dTem1Dc1dYNlJnNHJTWjBRRjZHQkdrUkhMKSB8CnwgUzFFMDYgfCBWb2ljZSAmIEVkaXQ6IFZPLCBSZW1peCwgVGltZWxpbmUgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9N2pHQkcyUV96USkgfCBbRHJpdmUgZm9sZGVyXShodHRwczovL2RyaXZlLmdvb2dsZS5jb20vZHJpdmUvZm9sZGVycy8xQ1J1bDZZYlJXNVlOMXZuMVRjMWRWajZJdGl0UnlCcykgfAoKIyMgU2Vhc29uIDIg4oCUICBLYWdnbGUgZW52aXJvbm1lbnQgZXhwZXJpbWVudHMKClRoZSBzZWFzb24gdGVzdHMgd2hpY2ggbW9kZWxzIGFuZCByZWNpcGVzIHdvcmsgd2l0aCBGU0Ygb24gS2FnZ2xlLgoKfCBFcGlzb2RlIHwgVGl0bGUgfCBWaWRlbyB8IFByYWN0aWNlIGZpbGVzIHwKfC0tLS18LS0tLXwtLS0tLXwtLS0tLXwKfCBTMkUwMSB8IEdhdGVkIEFjY2VzczogSHVnZ2luZyBGYWNlLCBLYWdnbGUsIEZTRiB8IFtXYXRjaF0oaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1CRExFWTE0ZndrKSB8IFtEcml2ZSBmb2xkZXJdKGh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS9kcml2ZS9mb2xkZXJzLzFVQjl5QTRBMGI2aURubmJaRTMySFBMc0VZSzFreHopIHwKfCBTMkUwMiB8IE1vdW50cyBhbmQgU2VjcmV0czogVHdvIEdhdGVzIGZvciBGU0Ygb24gS2FnZ2xlIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWtqTnhZWFJ6WFkpIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMUpPNUhUWnJSZzVSM3BYVWZDc0Zwb3BUUXBwb24pIHwKfCBTMkUwMyB8IFRoZSBQcm94eSBHYXA6IEhvdyB0aGUgV29ya2VyIEdvdCBPdXQgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9VDgwMDlXV0V6VEkpIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMUh6ek9CSVlLNkpwc1ltRjR1c2lLYXYxQTMwN1YpIHwKfCBTMkUwNCB8IFRoZSBNaW51cy1Ud28gRnJhbWVzOiBWaWRlbzJYJ3MgVGFpbCBUcmltIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVI3bzBKVHV3OEswRSkgfCBbRHJpdmUgZm9sZGVyXShodHRwczovL2RyaXZlLmdvb2dsZS5jb20vZHJpdmUvZm9sZGVycy8xYmROYVpYNVV3VWhWQTlTMW1XbVZZa0hoWjlpWmZ5VCkgfAp8IFMyRTA1IHwgVGhlIFZvaWNlIFNhZ2E6IFR3byBWb2ljZXMgVGhhdCBOZXZlciBTcG9rZSB8IFtXYXRjaF0oaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1vSmptdWRfV200KSB8IFtEcml2ZSBmb2xkZXJdKGh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS9kcml2ZS9mb2xkZXJzLzF4Sm1LYkNKeXZpR2dQcVkyWjBvWjY4TW1kU3pSUCkgfAp8IFMyRTA2IHwgVGhlIFJlc3VtZSBXYXZlIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW9mZy1mYWQtSm8pIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMVVXSWc3RjZlSzl0c3o1SDdJSHFnNlFKN2Q1WHpIKSB8CgojIyBTZWFzb24gMyDigJQgRlNGIFN0dWRpbyBvbiBLYWdnbGUKClRoZSBzZWFzb24gY29tcGFyZXMgZnJlZSBtb2RlbHMgb24gS2FnZ2xlIHdpdGggdGhlIHNhbWUgcHJvbXB0cywgdGhlbiBtYWtlcyBzaG9ydCBmaWxtcyB3aXRoIHdoYXQgcGFzc2VzLgoKfCBFcGlzb2RlIHwgVGl0bGUgfCBWaWRlbyB8IFByYWN0aWNlIGZpbGVzIHwKfC0tLS18LS0tLXwtLS0tLXwtLS0tLXwKfCBTM0UwMSB8IFRoZSBGcmVlIFZvaWNlIFNob3dkb3duIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWtwLTlmQmhHNGgwKSB8IFtEcml2ZSBmb2xkZXJdKGh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS9kcml2ZS9mb2xkZXJzLzFEWkJpb3NaRjdMRm51VklnczJEd2ltOHJ0UzI3a1ApIHwKfCBTM0UwMiB8IFRoZSBGYWN0b3J5IFRlc3QgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9cHdiTmRvM2NWTG0pIHwgW0RyaXZlIGZvbGRlcl0oaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2RyaXZlL2ZvbGRlcnMvMXloTnRtbDdFdUZlY3RfZnFzX3lOZjVIMWxMZS1sKSB8CnwgUzNFMDMgfCBGU0Ygb24gS2FnZ2xlOiA3IEFJIFZpZGVvIE1vZGVscyBUcmllZCB0byBCdWlsZCBhIEZhY3RvcnkuIEFsbCBGYWlsZWQuIHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWZCNHZyYi10Tzl3KSB8IFtEcml2ZSBmb2xkZXJdKGh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS9kcml2ZS9mb2xkZXJzLzFTTHpqYVBUcWpacGdkR3NweU40TFp2cVVlbk5EUFIpIHwKCiMjIFN0YW5kYWxvbmUgRXhwbGFpbmVycwoKRXhwbGFpbmVyIGVwaXNvZGVzIG91dHNpZGUgYW55IHNlYXNvbi4KCiB8IFRpdGxlIHwgVmlkZW8gfCBOb3RlcyB8CnwtLS18LS0tfC0tLS18CnwgVGhlIEpvdXJuZXkgb2YgYSBGcmFtZTogSG93IEZyZWUgU3R1ZGlvIEZsb3cgV29ya3MgfCBbV2F0Y2hdKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9WldWcnAtWVl5N2spIHwgTm90ZWJvb2tMTSBleHBsYWluZXIgZ2VuZXJhdGVkIGZyb20gdGhlIEZTRiByZXBvc2l0b3J5OyBub3QgcGFydCBvZiBhIHNlYXNvbi4gTm8gcHJhY3RpY2UgZmlsZXMuIHwKfCBPbmJvYXJkaW5nIEZTRiAwLjEuMHIjMTU6IFlvdXIgRmlyc3QgU3RlcHMgd2l0aCBGcmVlIFN0dWRpbyBGbG93IHwgW1dhdGNoXShodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTI5YTlsUlo1YmlrKSB8IE5vdGVib29rTE0gZXhwbGFpbmVyIGNvdmVyaW5nIEZTRiAwLjEuMHIjMTU7IG5vdCBwYXJ0IG9mIGEgc2Vhc29uLiBObyBwcmFjdGljZSBmaWxlcy4gfAoKIyMgTGlua3MKCi0gQ2hhbm5lbDogW011c2VWaWJlXShodHRwczovL3d3dy55b3V0dWJlLmNvbS9ATXVzZVZpYmUtaTRnKQotIFNob3J0IGxpbmtzIGh1YjogW2xpbmtzLm11c2V2aWJlLndvcmtlcnMuZGV2XShodHRwczovL2xpbmtzLm11c2V2aWJlLndvcmtlcnMuZGV2KQo=
+# FSF Experimental
+
+Supplementary links and notes for the MuseVibe YouTube series about FSF (Free Studio Flow): episode videos, practice files, and standalone explainers.
+
+Channel: [MuseVibe](https://www.youtube.com/@MuseVibe-i4g)
+
+## Season 1
+
+| Episode | Title | Video | Practice files |
+|---|----|----|----|
+| S1E01 | Meet FSF: Install to All Checks Passed | [Watch](https://www.youtube.com/watch?v=K8xP9PvG-gk) | —  |
+| S1E02 | Your First Real Motion: Blender Clay | [Watch](https://www.youtube.com/watch?v=g1SyRTTzU78) | [Drive folder](https://drive.google.com/drive/folders/1IeQAvhlTfJWip5AZ5-iPSat5mXSvRzje) |
+| S1E03 | Asset Library & Consistency: Character Turnarounds | [Watch](https://www.youtube.com/watch?v=utHl3VuQ) | [Drive folder](https://drive.google.com/drive/folders/1FKEKEcTHOCDkxDunCXZpMl1ulXz)|
+| S1E04 | Remote Rendering: Kaggle CPU to GPU Segments | [Watch](https://www.youtube.com/watch?v=jClZk3kluA) | [Drive folder](https://drive.google.com/drive/folders/1ZK6HOpnfTA-xziMuuSquJjp4-dL2RUr) |
+| S1E05 | Strict Consistency Is Hard: Layouts, Keyframes, and Receipts | [Watch](https://www.youtube.com/watch?v=kDkQ__eVsc) | [Drive folder](https://drive.google.com/drive/folders/1OwwSzmCsWX6Rg4rSZ0QF6GBGkRHL) |
+| S1E06 | Voice & Edit: VO, Remix, Timeline | [Watch](https://www.youtube.com/watch?v=7jGBG2Q_zQ) | [Drive folder](https://drive.google.com/drive/folders/1CRul6YbRW5YN1vn1Tc1dVj6ItitRyBs) |
+
+## Season 2 —  Kaggle environment experiments
+
+The season tests which models and recipes work with FSF on Kaggle.
+
+| Episode | Title | Video | Practice files |
+|----|----|-----|-----|
+| S2E01 | Gated Access: Hugging Face, Kaggle, FSF | [Watch](https://www.youtube.com/watch?v=BDLEY14fwk) | [Drive folder](https://drive.google.com/drive/folders/1UB9yA4A0b6iDnnbZE32HPLsEYK1kxz) |
+| S2E02 | Mounts and Secrets: Two Gates for FSF on Kaggle | [Watch](https://www.youtube.com/watch?v=kjNxYXRzXY) | [Drive folder](https://drive.google.com/drive/folders/1JO5HTZrRg5R3pXUfCsFpopTQppon) |
+| S2E03 | The Proxy Gap: How the Worker Got Out | [Watch](https://www.youtube.com/watch?v=T8009WWEzTI) | [Drive folder](https://drive.google.com/drive/folders/1HzzOBIYK6JpsYmF4usiKav1A307V) |
+| S2E04 | The Minus-Two Frames: Video2X's Tail Trim | [Watch](https://www.youtube.com/watch?v=R7o0JTuw8K0E) | [Drive folder](https://drive.google.com/drive/folders/1bdNaZX5UwUhVA9S1mWmVYkHhZ9iZfyT) |
+| S2E05 | The Voice Saga: Two Voices That Never Spoke | [Watch](https://www.youtube.com/watch?v=oJjmud_Wm4) | [Drive folder](https://drive.google.com/drive/folders/1xJmKbCJyviGgPqY2Z0oZ68MmdSzRP) |
+| S2E06 | The Resume Wave | [Watch](https://www.youtube.com/watch?v=ofg-fad-Jo) | [Drive folder](https://drive.google.com/drive/folders/1UWIg7F6eK9tsz5H7IHqg6QJ7d5XzH) |
+
+## Season 3 — FSF Studio on Kaggle
+
+The season compares free models on Kaggle with the same prompts, then makes short films with what passes.
+
+| Episode | Title | Video | Practice files |
+|----|----|-----|-----|
+| S3E01 | The Free Voice Showdown | [Watch](https://www.youtube.com/watch?v=kp-9fBhG4h0) | [Drive folder](https://drive.google.com/drive/folders/1DZBiosZF7LFnuVIgs2Dwim8rtS27kP) |
+| S3E02 | The Factory Test | [Watch](https://www.youtube.com/watch?v=pwbNdo3cVLm) | [Drive folder](https://drive.google.com/drive/folders/1yhNtml7EuFect_fqs_yNf5H1lLe-l) |
+| S3E03 | FSF on Kaggle: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
+
+## Standalone Explainers
+
+Explainer episodes outside any season.
+
+ | Title | Video | Notes |
+|---|---|----|
+| The Journey of a Frame: How Free Studio Flow Works | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
+| Onboarding FSF 0.1.0r#15: Your First Steps with Free Studio Flow | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0r#15; not part of a season. No practice files. |
+| B-Roll Library Generator: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
+
+## Links
+
+- Channel: [MuseVibe](https://www.youtube.com/@MuseVibe-i4g)
+- Short links hub: [links.musevibe.workers.dev](https://links.musevibe.workers.dev)
