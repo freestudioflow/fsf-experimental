@@ -47,6 +47,7 @@ Explainer episodes outside any season.
 | The Journey of a Frame: How Free Studio Flow Works | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
 | Onboarding FSF 0.1.0r#15: Your First Steps with Free Studio Flow | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0r#15; not part of a season. No practice files. |
 | B-Roll Library Generator: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
+| B-Roll Library Generator v2: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=aE6C5VQ1RIA) | Second version of the B-Roll Library Generator explainer, with new dark slides and new narration; claims checked against the repo. No practice files. |
 
 ## Links
 
