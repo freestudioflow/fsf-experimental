@@ -51,7 +51,7 @@ Explainer episodes outside any season.
 | B-Roll Library Generator v2: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=aE6C5VQ1RIA) | Second version of the B-Roll Library Generator explainer, with new dark slides and new narration; claims checked against the repo. No practice files. |
 | GhostFleet: Many Remote Resources, One Verified Workflow | [Watch](https://youtu.be/6NFkhg2ZQWI) | Explainer on the GhostFleet workflow for AI coding agents: many remote resources, one verified workflow. No practice files. |
 | PDX Benchmarks: A Formal Audit of Small Language Model Task Governance | [Watch](https://www.youtube.com/watch?v=V91Q_KjwkQ8) | Explainer on the pdx-benchmarks repo: 1,444 evaluations across 28 jobs; the evidence supports auditability only. No practice files. |
-| PDX Guardian: A Crash-Safe OTA Gate for QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
+| PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
 
 ## Links
 
