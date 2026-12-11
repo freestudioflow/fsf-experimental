@@ -36,7 +36,7 @@ The season compares free models with the same prompts, then makes short films wi
 |----|----|-----|-----|
 | S3E01 | The Free Voice Showdown | [Watch](https://www.youtube.com/watch?v=kp-9fBhG4h0) | [Drive folder](https://drive.google.com/drive/folders/1DZBiosZF7LFnuVIgs2Dwim8rtS27kP) |
 | S3E02 | The Factory Test | [Watch](https://www.youtube.com/watch?v=pwbNdo3cVLM) | [Drive folder](https://drive.google.com/drive/folders/1yhNtml7EuFect_fqs_yNf5H1lLe-l) |
-| S3E03 | FSF Studio: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
+| S3E03 | FSF on Kaggle: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
 | S3E04 | FSF Studio: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
 
 ## Standalone Explainers
