@@ -28,16 +28,16 @@ The season tests which models and recipes work with FSF on Kaggle.
 | S2E05 | The Voice Saga: Two Voices That Never Spoke | [Watch](https://www.youtube.com/watch?v=oJjmud_Wm4) | [Drive folder](https://drive.google.com/drive/folders/1xJmKbCJyviGgPqY2Z0oZ68MmdSzRP) |
 | S2E06 | The Resume Wave | [Watch](https://www.youtube.com/watch?v=ofg-fad-Jo) | [Drive folder](https://drive.google.com/drive/folders/1UWIg7F6eK9tsz5H7IHqg6QJ7d5XzH) |
 
-## Season 3 — FSF Studio on Kaggle
+## Season 3 — FSF Studio
 
-The season compares free models on Kaggle with the same prompts, then makes short films with what passes.
+The season compares free models with the same prompts, then makes short films with what passes — on Kaggle, locally, and on other free compute, all under the same FSF workflow.
 
 | Episode | Title | Video | Practice files |
 |----|----|-----|-----|
 | S3E01 | The Free Voice Showdown | [Watch](https://www.youtube.com/watch?v=kp-9fBhG4h0) | [Drive folder](https://drive.google.com/drive/folders/1DZBiosZF7LFnuVIgs2Dwim8rtS27kP) |
 | S3E02 | The Factory Test | [Watch](https://www.youtube.com/watch?v=pwbNdo3cVLM) | [Drive folder](https://drive.google.com/drive/folders/1yhNtml7EuFect_fqs_yNf5H1lLe-l) |
-| S3E03 | FSF on Kaggle: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
-| S3E04 | FSF on Kaggle: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
+| S3E03 | FSF Studio: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
+| S3E04 | FSF Studio: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
 
 ## Standalone Explainers
 
