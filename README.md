@@ -52,6 +52,7 @@ Explainer episodes outside any season.
 | GhostFleet: Many Remote Resources, One Verified Workflow | [Watch](https://youtu.be/6NFkhg2ZQWI) | Explainer on the GhostFleet workflow for AI coding agents: many remote resources, one verified workflow. No practice files. |
 | PDX Benchmarks: A Formal Audit of Small Language Model Task Governance | [Watch](https://www.youtube.com/watch?v=V91Q_KjwkQ8) | Explainer on the pdx-benchmarks repo: 1,444 evaluations across 28 jobs; the evidence supports auditability only. No practice files. |
 | PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
+| PDX Local AI: Tasks, Documents, and Memory for Your AI Assistant | [Watch](https://youtu.be/DWPPmv_QkCM) | Explainer on the pdx-local-ai repo: local tasks, documents, and memory for AI assistants over MCP, with human approval and host verification. No practice files. |
 
 ## Standalone Films
 
