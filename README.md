@@ -53,6 +53,17 @@ Explainer episodes outside any season.
 | PDX Benchmarks: A Formal Audit of Small Language Model Task Governance | [Watch](https://www.youtube.com/watch?v=V91Q_KjwkQ8) | Explainer on the pdx-benchmarks repo: 1,444 evaluations across 28 jobs; the evidence supports auditability only. No practice files. |
 | PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
 
+## Standalone Films
+
+Short films and open challenges outside any season.
+
+| Title | Video | Notes |
+|---|---|---|
+| Red Line: A 3-Minute One-Take White-Model Film | [Watch](https://youtu.be/MNQjb-6muRI) | Three-minute white-model one-take about a sluice gate; with sound. |
+| Red Line (Silent): A 3-Minute One-Take White-Model Film | [Watch](https://youtu.be/wuOaBZxCVLo) | Same film, no sound — the clean reference. |
+| Red Line: One Room, Three Minutes, No Cuts — Take the Challenge | [Watch](https://youtu.be/x9yxvl0PTKA) | The open challenge: turn the white model into a realistic film, or build your own three-minute white model. |
+| Echo Station — A Distress Call From 37 Years Ago, in Her Own Voice | [Watch](https://www.youtube.com/watch?v=Q4xO79Y1QCU) | Three-minute trailer, 18 shots of 10 seconds each, made with FSF local dispatch; the S3E05 analysis episode is coming. |
+
 ## Links
 
 - Channel: [MuseVibe](https://www.youtube.com/@MuseVibe-i4g)
