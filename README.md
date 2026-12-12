@@ -38,6 +38,7 @@ The season compares free models with the same prompts, then makes short films wi
 | S3E02 | The Factory Test | [Watch](https://www.youtube.com/watch?v=pwbNdo3cVLM) | [Drive folder](https://drive.google.com/drive/folders/1yhNtml7EuFect_fqs_yNf5H1lLe-l) |
 | S3E03 | FSF on Kaggle: 7 AI Video Models Tried to Build a Factory. All Failed. | [Watch](https://www.youtube.com/watch?v=fB4vrb-tO9w) | [Drive folder](https://drive.google.com/drive/folders/1SLzjaPTqjZpgdGspyN4LZvqUenNDPR) |
 | S3E04 | FSF Studio: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
+| [S3E05] FSF + Muse: We Let AI Judge Its Own Film — 8 of 18 Shots Passed | [Watch](https://youtu.be/9vpfrnrtx1Q) | Season 3 finale of the season format: 18-shot Echo Station trailer reviewed model-side (8 pass, 10 fail) plus human operator layer. No practice files. |
 
 ## Standalone Explainers
 
@@ -56,6 +57,7 @@ Explainer episodes outside any season.
 | ProDocuX Kernel: Deterministic Documents, No AI Guessing | [Watch](https://youtu.be/nWLKgq_mLMY) | Explainer on the ProDocuX kernel: deterministic document engine with zero LLM calls, bounded intake, and typed evidence verification. No practice files. |
 | ProDocuX Document API: Extract, Compare, Validate, and Render Through One API | [Watch](https://youtu.be/EUE2cM7c_CE) | Explainer on the ProDocuX Document API on RapidAPI: structured JSON blocks, asynchronous jobs, declared limits, deterministic kernel underneath. No practice files. |
 | PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
+| [PDX01] Someone Changed the Contract. The AI Caught It — With Hashes. | [Watch](https://youtu.be/jQYZ9DVgwN8) | PDX series opener: Muse as substitute brain, ProDocuX kernel + PDX Artifact Engine catch a silent contract change with hashes. No practice files. |
 
 ## Standalone Films
 
