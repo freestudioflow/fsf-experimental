@@ -40,16 +40,11 @@ The season compares free models with the same prompts, then makes short films wi
 | S3E04 | FSF Studio: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
 | [S3E05] FSF + Muse: We Let AI Judge Its Own Film — 8 of 18 Shots Passed | [Watch](https://youtu.be/9vpfrnrtx1Q) | Season 3 finale of the season format: 18-shot Echo Station trailer reviewed model-side (8 pass, 10 fail) plus human operator layer. No practice files. |
 
-## Standalone Explainers
+## PDX Series
 
-Explainer episodes outside any season.
+PDX products with Muse as the substitute brain: Muse supplies the intelligence, PDX supplies deterministic execution and verification. Numbered PDX01, PDX02, ...; earlier unnumbered explainers listed first.
 
- | Title | Video | Notes |
 |---|---|----|
-| The Journey of a Frame: How Free Studio Flow Works | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
-| Onboarding FSF 0.1.0r#15: Your First Steps with Free Studio Flow | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0r#15; not part of a season. No practice files. |
-| B-Roll Library Generator: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
-| B-Roll Library Generator v2: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=aE6C5VQ1RIA) | Second version of the B-Roll Library Generator explainer, with new dark slides and new narration; claims checked against the repo. No practice files. |
 | GhostFleet: Many Remote Resources, One Verified Workflow | [Watch](https://youtu.be/6NFkhg2ZQWI) | Explainer on the GhostFleet workflow for AI coding agents: many remote resources, one verified workflow. No practice files. |
 | PDX Benchmarks: A Formal Audit of Small Language Model Task Governance | [Watch](https://www.youtube.com/watch?v=V91Q_KjwkQ8) | Explainer on the pdx-benchmarks repo: 1,444 evaluations across 28 jobs; the evidence supports auditability only. No practice files. |
 | PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
@@ -58,6 +53,16 @@ Explainer episodes outside any season.
 | ProDocuX Document API: Extract, Compare, Validate, and Render Through One API | [Watch](https://youtu.be/EUE2cM7c_CE) | Explainer on the ProDocuX Document API on RapidAPI: structured JSON blocks, asynchronous jobs, declared limits, deterministic kernel underneath. No practice files. |
 | PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
 | [PDX01] Someone Changed the Contract. The AI Caught It — With Hashes. | [Watch](https://youtu.be/jQYZ9DVgwN8) | PDX series opener: Muse as substitute brain, ProDocuX kernel + PDX Artifact Engine catch a silent contract change with hashes. No practice files. |
+
+## AI Series
+
+Standalone AI topics and explainers outside the FSF and PDX series.
+
+|---|---|----|
+| The Journey of a Frame: How Free Studio Flow Works | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
+| Onboarding FSF 0.1.0r#15: Your First Steps with Free Studio Flow | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0r#15; not part of a season. No practice files. |
+| B-Roll Library Generator: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
+| B-Roll Library Generator v2: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=aE6C5VQ1RIA) | Second version of the B-Roll Library Generator explainer, with new dark slides and new narration; claims checked against the repo. No practice files. |
 
 ## Standalone Films
 
