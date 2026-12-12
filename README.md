@@ -44,7 +44,8 @@ The season compares free models with the same prompts, then makes short films wi
 
 PDX products with Muse as the substitute brain: Muse supplies the intelligence, PDX supplies deterministic execution and verification. Numbered PDX01, PDX02, ...; earlier unnumbered explainers listed first.
 
-|---|---|----|
+| Episode | Link | Notes |
+|---|---|---|
 | GhostFleet: Many Remote Resources, One Verified Workflow | [Watch](https://youtu.be/6NFkhg2ZQWI) | Explainer on the GhostFleet workflow for AI coding agents: many remote resources, one verified workflow. No practice files. |
 | PDX Benchmarks: A Formal Audit of Small Language Model Task Governance | [Watch](https://www.youtube.com/watch?v=V91Q_KjwkQ8) | Explainer on the pdx-benchmarks repo: 1,444 evaluations across 28 jobs; the evidence supports auditability only. No practice files. |
 | PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
@@ -58,7 +59,8 @@ PDX products with Muse as the substitute brain: Muse supplies the intelligence, 
 
 Standalone AI topics and explainers outside the FSF and PDX series.
 
-|---|---|----|
+| Episode | Link | Notes |
+|---|---|---|
 | The Journey of a Frame: How Free Studio Flow Works | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
 | Onboarding FSF 0.1.0r#15: Your First Steps with Free Studio Flow | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0r#15; not part of a season. No practice files. |
 | B-Roll Library Generator: Free AI B-Roll on Kaggle, from a Word Doc | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
