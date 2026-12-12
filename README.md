@@ -54,6 +54,8 @@ Explainer episodes outside any season.
 | PDX Guardian: Crash-Safe OTA Gate & In-Motion Safety on QNX 8.0 | [Watch](https://youtu.be/ejWhYS9CnWU) | Explainer on the pdx-guardian repo: QNX 8.0 crash-safe OTA gate and in-motion safety; fail closed, never assume. No practice files. |
 | PDX Local AI: Tasks, Documents, and Memory for Your AI Assistant | [Watch](https://youtu.be/DWPPmv_QkCM) | Explainer on the pdx-local-ai repo: local tasks, documents, and memory for AI assistants over MCP, with human approval and host verification. No practice files. |
 | ProDocuX Kernel: Deterministic Documents, No AI Guessing | [Watch](https://youtu.be/nWLKgq_mLMY) | Explainer on the ProDocuX kernel: deterministic document engine with zero LLM calls, bounded intake, and typed evidence verification. No practice files. |
+| ProDocuX Document API: Extract, Compare, Validate, and Render Through One API | [Watch](https://youtu.be/EUE2cM7c_CE) | Explainer on the ProDocuX Document API on RapidAPI: structured JSON blocks, asynchronous jobs, declared limits, deterministic kernel underneath. No practice files. |
+| PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
 
 ## Standalone Films
 
