@@ -40,6 +40,14 @@ The season compares free models with the same prompts, then makes short films wi
 | S3E04 | FSF Studio: A Clay Factory, Built Without AI | [Watch](https://www.youtube.com/watch?v=nwWlsFe4Zos) | — |
 | S3E05 | FSF + Muse: We Let AI Judge Its Own Film — 8 of 18 Shots Passed | [Watch](https://youtu.be/9vpfrnrtx1Q) | — |
 
+## FSF Series
+
+Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episodes.
+
+| Episode | Title | Video | Practice files |
+|----|----|-----|-----|
+| FSF01 | When Kaggle Free GPU Is No Longer Stable — Rent a Bigger Card, Keep Locked FSF Plans | [Watch](https://youtu.be/JY-QO9VHiwo) | — |
+
 ## PDX Series
 
 PDX products with Muse as the substitute brain: Muse supplies the intelligence, PDX supplies deterministic execution and verification. Numbered PDX01, PDX02, ...; earlier unnumbered explainers listed first.
