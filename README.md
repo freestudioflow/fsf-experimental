@@ -47,6 +47,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 | Episode | Title | Video | Practice files |
 |----|----|-----|-----|
 | FSF01 | Kaggle Free GPU Is Stuck? Rent a Bigger Card, Keep Locked FSF Plans [FSF01] | [Watch](https://youtu.be/JY-QO9VHiwo) | — |
+| FSF02 | ABot + Muse + Nemotron: Real Physics or Fake? You Judge [FSF02] | [Watch](https://youtu.be/BAnbqTJR50s) | — |
 
 ## PDX Series
 
