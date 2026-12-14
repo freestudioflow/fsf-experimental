@@ -48,6 +48,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 |----|----|-----|-----|
 | FSF01 | Kaggle Free GPU Is Stuck? Rent a Bigger Card, Keep Locked FSF Plans [FSF01] | [Watch](https://youtu.be/JY-QO9VHiwo) | — |
 | FSF02 | ABot + Muse + Nemotron: Real Physics or Fake? You Judge [FSF02] | [Watch](https://youtu.be/BAnbqTJR50s) | — |
+| FSF03 | Wan2.2 vs Muse Native: Can Open Weights Remake Echo Station? [FSF03] | [Watch](https://youtu.be/54DWppmilbY) | — |
 
 ## PDX Series
 
