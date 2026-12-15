@@ -50,6 +50,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 | FSF02 | ABot + Muse + Nemotron: Real Physics or Fake? You Judge [FSF02] | [Watch](https://youtu.be/BAnbqTJR50s) | — |
 | FSF03 | Wan2.2 vs Muse Native: Can Open Weights Remake Echo Station? [FSF03] | [Watch](https://youtu.be/54DWppmilbY) | — |
 | FSF04 | LTX-2.5 vs Wan2.2 vs Kandinsky 6: Can Any of Them Spell? [FSF04] | [Watch](https://youtu.be/s7CzTv8_lyI) | [Drive zip](https://drive.google.com/file/d/1OeG1VgN2XvLJqdkOxsBUx2V-6Odicpb2/view?usp=drivesdk) |
+| FSF05 | Wan2.2 Lighthouse: Can Stronger Words Make It Move? [FSF05] | [Watch](https://youtu.be/ePHkTtWi_hE) | [Drive zip](https://drive.google.com/file/d/1A8R7kpcVK8Bax782zZzSeOc2Ssq1gdtx/view?usp=drivesdk) |
 
 ## PDX Series
 
