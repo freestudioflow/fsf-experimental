@@ -51,6 +51,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 | FSF03 | Wan2.2 vs Muse Native: Can Open Weights Remake Echo Station? [FSF03] | [Watch](https://youtu.be/54DWppmilbY) | — |
 | FSF04 | LTX-2.5 vs Wan2.2 vs Kandinsky 6: Can Any of Them Spell? [FSF04] | [Watch](https://youtu.be/s7CzTv8_lyI) | [Drive zip](https://drive.google.com/file/d/1OeG1VgN2XvLJqdkOxsBUx2V-6Odicpb2/view?usp=drivesdk) |
 | FSF05 | Wan2.2 Lighthouse: Can Stronger Words Make It Move? [FSF05] | [Watch](https://youtu.be/CVtxZfh7Nk4) | [Drive zip](https://drive.google.com/file/d/1A8R7kpcVK8Bax782zZzSeOc2Ssq1gdtx/view?usp=drivesdk) |
+| FSF06 | Wan2.2 + Real Rain: Can We Build a 1-Hour Sleep Film? [FSF06] | [Watch](https://youtu.be/ZKz0oXx3I8s) | — |
 
 ## PDX Series
 
@@ -66,6 +67,7 @@ PDX products with Muse as the substitute brain: Muse supplies the intelligence, 
 | ProDocuX Document API: Extract, Compare, Validate, and Render Through One API | [Watch](https://youtu.be/EUE2cM7c_CE) | Explainer on the ProDocuX Document API on RapidAPI: structured JSON blocks, asynchronous jobs, declared limits, deterministic kernel underneath. No practice files. |
 | PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
 | ProDocuX Local AI Caught a Changed Contract Number [PDX01] | [Watch](https://youtu.be/jQYZ9DVgwN8) | PDX series opener: Muse as substitute brain, ProDocuX kernel + PDX Artifact Engine catch a silent contract change with hashes. No practice files. |
+| Simular Box + InstaBox Fixed the Code — But Who Graded It? [PDX02] | [Watch](https://youtu.be/U7m9RQVKxgU) | GhostFleet step by step on two cloud computers: honest fix passes 6/6, cheat-all patch reports OK on both machines but fails the local verifier (test_files_changed=1) and Kernel verdict. No practice files; repo: https://github.com/pdx-experimental/pdx-ghostfleet |
 
 ## AI Series
 
