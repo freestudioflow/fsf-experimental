@@ -53,6 +53,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 | FSF05 | Wan2.2 Lighthouse: Can Stronger Words Make It Move? [FSF05] | [Watch](https://youtu.be/CVtxZfh7Nk4) | [Drive zip](https://drive.google.com/file/d/1A8R7kpcVK8Bax782zZzSeOc2Ssq1gdtx/view?usp=drivesdk) |
 | FSF06 | Wan2.2 + Real Rain: Can We Build a 1-Hour Sleep Film? [FSF06] | [Watch](https://youtu.be/ZKz0oXx3I8s) | — |
 | FSF07 | LTX-2.5 vs Wan2.2 vs Kandinsky 6: Continuity Without an Anchor — Can They Hold One Shot? [FSF07] | [Watch](https://youtu.be/2dhp1qbfxNQ) | [Drive zip](https://drive.google.com/file/d/1oiS8reqxGaoczKMxHR5rfMcNPdNk9P2t/view?usp=drivesdk) |
+| FSF08 | Nemotron Saw the Defect — Why Did It Say PASS? [FSF08] | [Watch](https://youtu.be/L0skvmLQc3A) | — |
 
 ## PDX Series
 
