@@ -54,6 +54,7 @@ Numbered FSF01, FSF02, ...; publish when ready, cross-referencing earlier episod
 | FSF06 | Wan2.2 + Real Rain: Can We Build a 1-Hour Sleep Film? [FSF06] | [Watch](https://youtu.be/ZKz0oXx3I8s) | — |
 | FSF07 | LTX-2.5 vs Wan2.2 vs Kandinsky 6: Continuity Without an Anchor — Can They Hold One Shot? [FSF07] | [Watch](https://youtu.be/2dhp1qbfxNQ) | [Drive zip](https://drive.google.com/file/d/1oiS8reqxGaoczKMxHR5rfMcNPdNk9P2t/view?usp=drivesdk) |
 | FSF08 | Nemotron Saw the Defect — Why Did It Say PASS? [FSF08] | [Watch](https://youtu.be/L0skvmLQc3A) | [Drive zip](https://drive.google.com/file/d/1QZKjp6eciEErD0yjLf6N5GAJD7SZGyc_/view?usp=drivesdk) |
+| FSF09 | Qwen-Image-Edit vs FLUX.2 Klein: Same Dog, Who Kept Bruno Bruno? [FSF09] | [Watch](https://youtu.be/7ag2QIZY3sc) | [Drive zip](https://drive.google.com/file/d/15VWz2l6UrYsBlzQIyppHoAK_Cz5xPlL5/view?usp=drivesdk) |
 
 ## PDX Series
 
