@@ -71,3 +71,9 @@ PDX products with Muse as the substitute brain: Muse supplies the intelligence, 
 | PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
 | ProDocuX Local AI Caught a Changed Contract Number [PDX01] | [Watch](https://youtu.be/jQYZ9DVgwN8) | PDX series opener: Muse as substitute brain, ProDocuX kernel + PDX Artifact Engine catch a silent contract change with hashes. No practice files. |
 | Simular Box + InstaBox + NVIDIA Model: GhostFleet Extensible Resource Management [PDX02] | [Watch](https://youtu.be/Ri8f6i7bu-A) | GhostFleet step by step: NVIDIA model poolside/laguna-xs-2.1 (NVIDIA Build) proposes the patch, human approves, Simular Box + InstaBox run it (203/146 ms), local verifier + Kernel grade it — honest fix passes 6/6, presenter-constructed cheat-all reports OK but fails (test_files_changed=1). Practice pack: https://drive.google.com/file/d/1TK8QRzVJ4bcYU8amwIwh53qgI4uH322V/view?usp=drivesdk (broken repo, NVIDIA-model patch, cheat patch, local verifier, Telegram PB adapter guide); repo: https://github.com/pdx-experimental/pdx-ghostfleet |
+
+## AI Series
+
+| Episode | Title | Video | Practice files |
+|----|----|-----|-----|
+| AI01 | Muse Video 2 Claims One Take — Can It Return to the Same Room? [AI01] | [Watch](https://youtu.be/osLrqdvyxpo) | [Drive zip](https://drive.google.com/file/d/1SJP-PFTCuU0n6YIDFo8W5y5YTUtArREV/view?usp=drivesdk) |
