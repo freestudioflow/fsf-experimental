@@ -98,3 +98,9 @@ Short films and open challenges outside any season.
 
 - Channel: [MuseVibe](https://www.youtube.com/@MuseVibe-i4g)
 - Short links hub: [links.musevibe.workers.dev](https://links.musevibe.workers.dev)
+
+## AI Series
+
+| Episode | Title | Video | Practice files |
+|----|----|-----|-----|
+| AI01 | Muse Video 2 Claims One Take — Can It Return to the Same Room? [AI01] | [Watch](https://youtu.be/osLrqdvyxpo) | [Drive zip](https://drive.google.com/file/d/1SJP-PFTCuU0n6YIDFo8W5y5YTUtArREV/view?usp=drivesdk) |
