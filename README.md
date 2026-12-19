@@ -71,36 +71,3 @@ PDX products with Muse as the substitute brain: Muse supplies the intelligence, 
 | PDX Artifact Engine: Plans In, Manifests Out, Every Step Verified | [Watch](https://youtu.be/mjmr1qlO9yw) | Explainer on the pdx-artifact-engine repo: model-optional deterministic orchestration, plans in and manifests out, every step verified. No practice files. |
 | ProDocuX Local AI Caught a Changed Contract Number [PDX01] | [Watch](https://youtu.be/jQYZ9DVgwN8) | PDX series opener: Muse as substitute brain, ProDocuX kernel + PDX Artifact Engine catch a silent contract change with hashes. No practice files. |
 | Simular Box + InstaBox + NVIDIA Model: GhostFleet Extensible Resource Management [PDX02] | [Watch](https://youtu.be/Ri8f6i7bu-A) | GhostFleet step by step: NVIDIA model poolside/laguna-xs-2.1 (NVIDIA Build) proposes the patch, human approves, Simular Box + InstaBox run it (203/146 ms), local verifier + Kernel grade it — honest fix passes 6/6, presenter-constructed cheat-all reports OK but fails (test_files_changed=1). Practice pack: https://drive.google.com/file/d/1TK8QRzVJ4bcYU8amwIwh53qgI4uH322V/view?usp=drivesdk (broken repo, NVIDIA-model patch, cheat patch, local verifier, Telegram PB adapter guide); repo: https://github.com/pdx-experimental/pdx-ghostfleet |
-
-## AI Series
-
-Standalone AI topics and explainers outside the FSF and PDX series.
-
-| Episode | Link | Notes |
-|---|---|---|
-| How AI Video Pipelines Work: Journey of a Frame [FSF] | [Watch](https://www.youtube.com/watch?v=ZWVrp-YYy7k) | NotebookLM explainer generated from the FSF repository; not part of a season. No practice files. |
-| Free Studio Flow FSF Onboarding: First Steps | [Watch](https://www.youtube.com/watch?v=29a9lRZ5bik) | NotebookLM explainer covering FSF 0.1.0rc15; not part of a season. No practice files. |
-| Free AI B-Roll on Kaggle From a Word Doc [FSF] | [Watch](https://www.youtube.com/watch?v=5vWMB3blrBk) | NotebookLM explainer generated from the b-roll-library-generator repo; claims checked against the repo. No practice files. |
-| Free AI B-Roll on Kaggle From a Word Doc v2 [FSF] | [Watch](https://www.youtube.com/watch?v=aE6C5VQ1RIA) | Second version of the B-Roll Library Generator explainer, with new dark slides and new narration; claims checked against the repo. No practice files. |
-
-## Standalone Films
-
-Short films and open challenges outside any season.
-
-| Title | Video | Notes |
-|---|---|---|
-| Blender White-Model One-Take: 3 Minutes, No Cuts [Red Line] | [Watch](https://youtu.be/MNQjb-6muRI) | Three-minute white-model one-take about a sluice gate; with sound. |
-| Blender White-Model One-Take, Silent: 3 Minutes No Cuts [Red Line] | [Watch](https://youtu.be/wuOaBZxCVLo) | Same film, no sound — the clean reference. |
-| AI One-Take Challenge: 3 Minutes, No Cuts, One Room [Red Line] | [Watch](https://youtu.be/x9yxvl0PTKA) | The open challenge: turn the white model into a realistic film, or build your own three-minute white model. |
-| Muse AI Film: A Distress Call From 37 Years Ago, in Her Own Voice | [Watch](https://www.youtube.com/watch?v=Q4xO79Y1QCU) | Three-minute trailer, 18 shots of 10 seconds each, made with FSF local dispatch; the S3E05 analysis episode is coming. |
-
-## Links
-
-- Channel: [MuseVibe](https://www.youtube.com/@MuseVibe-i4g)
-- Short links hub: [links.musevibe.workers.dev](https://links.musevibe.workers.dev)
-
-## AI Series
-
-| Episode | Title | Video | Practice files |
-|----|----|-----|-----|
-| AI01 | Muse Video 2 Claims One Take — Can It Return to the Same Room? [AI01] | [Watch](https://youtu.be/osLrqdvyxpo) | [Drive zip](https://drive.google.com/file/d/1SJP-PFTCuU0n6YIDFo8W5y5YTUtArREV/view?usp=drivesdk) |
