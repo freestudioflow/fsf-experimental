@@ -79,3 +79,4 @@ PDX products with Muse as the substitute brain: Muse supplies the intelligence, 
 |----|----|-----|-----|
 | AI01 | Muse Video 2 Claims One Take — Can It Return to the Same Room? [AI01] | [Watch](https://youtu.be/osLrqdvyxpo) | [Drive zip](https://drive.google.com/file/d/1SJP-PFTCuU0n6YIDFo8W5y5YTUtArREV/view?usp=drivesdk) |
 | AI02 | Kling 4.5 by 7 Elo, Seedance 12.6x Price, Wan Never Left? [AI02] | [Watch](https://youtu.be/fw_98Il8dqU) | — |
+| AI03 | Muse + Local AI: 176 Agents, 18x Less Background? [AI03] | [Watch](https://youtu.be/vg-VdQljPio) | — |
